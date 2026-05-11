@@ -1,0 +1,283 @@
+/* =============================================
+   FLIPBOOK GUIDED TOUR — Premium Glassmorphic
+   ============================================= */
+
+/* ── Overlay ── */
+.tour-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: auto;
+}
+
+.tour-spotlight-svg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+  pointer-events: auto;
+}
+
+.tour-spotlight-cutout {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Spotlight Ring Glow ── */
+.tour-spotlight-ring {
+  position: fixed;
+  z-index: 10000;
+  border-radius: 14px;
+  border: 2px solid rgba(168, 85, 247, 0.6);
+  box-shadow:
+    0 0 20px rgba(168, 85, 247, 0.3),
+    0 0 40px rgba(168, 85, 247, 0.15),
+    inset 0 0 20px rgba(168, 85, 247, 0.05);
+  pointer-events: none;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: tour-ring-pulse 2s ease-in-out infinite;
+}
+
+@keyframes tour-ring-pulse {
+  0%, 100% {
+    box-shadow:
+      0 0 20px rgba(168, 85, 247, 0.3),
+      0 0 40px rgba(168, 85, 247, 0.15);
+    border-color: rgba(168, 85, 247, 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 30px rgba(168, 85, 247, 0.45),
+      0 0 60px rgba(168, 85, 247, 0.2);
+    border-color: rgba(168, 85, 247, 0.8);
+  }
+}
+
+/* ── Tooltip Card ── */
+.tour-tooltip {
+  position: fixed;
+  z-index: 10001;
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  background: rgba(17, 17, 27, 0.92);
+  backdrop-filter: blur(24px) saturate(1.6);
+  -webkit-backdrop-filter: blur(24px) saturate(1.6);
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  border-radius: 16px;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.5),
+    0 0 40px rgba(168, 85, 247, 0.08);
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.tour-tooltip-entering {
+  opacity: 0;
+  transform: translateY(8px) scale(0.97);
+}
+
+.tour-tooltip-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ── Close Button ── */
+.tour-tooltip-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tour-tooltip-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+/* ── Progress Bar ── */
+.tour-progress-bar {
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.tour-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  border-radius: 0 3px 3px 0;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Content ── */
+.tour-tooltip-content {
+  padding: 24px 24px 16px;
+}
+
+.tour-tooltip-icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.tour-tooltip-title {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.tour-tooltip-description {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0;
+}
+
+/* ── Navigation ── */
+.tour-tooltip-nav {
+  padding: 14px 24px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tour-step-counter {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.35);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.tour-nav-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.tour-nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 14px;
+  border-radius: 10px;
+  border: none;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tour-nav-prev {
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.tour-nav-prev:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.tour-nav-next {
+  background: linear-gradient(135deg, #a855f7, #9333ea);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(168, 85, 247, 0.35);
+}
+
+.tour-nav-next:hover {
+  background: linear-gradient(135deg, #b96cf7, #a855f7);
+  box-shadow: 0 4px 20px rgba(168, 85, 247, 0.5);
+  transform: translateY(-1px);
+}
+
+/* ── Help Button (floating) ── */
+.tour-help-button {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 50;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  background: rgba(17, 17, 27, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: rgba(168, 85, 247, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.3),
+    0 0 20px rgba(168, 85, 247, 0.1);
+  animation: tour-help-entrance 0.5s cubic-bezier(0.16, 1, 0.3, 1) 2s both;
+}
+
+.tour-help-button:hover {
+  background: rgba(168, 85, 247, 0.2);
+  border-color: rgba(168, 85, 247, 0.7);
+  color: #fff;
+  transform: scale(1.1);
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.4),
+    0 0 30px rgba(168, 85, 247, 0.25);
+}
+
+@keyframes tour-help-entrance {
+  from {
+    opacity: 0;
+    transform: scale(0.5) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ── Mobile Responsive ── */
+@media (max-width: 640px) {
+  .tour-tooltip {
+    width: calc(100vw - 24px);
+    max-width: none;
+    border-radius: 14px;
+  }
+
+  .tour-tooltip-content {
+    padding: 20px 18px 12px;
+  }
+
+  .tour-tooltip-title {
+    font-size: 15px;
+  }
+
+  .tour-tooltip-description {
+    font-size: 12.5px;
+  }
+
+  .tour-tooltip-nav {
+    padding: 12px 18px 16px;
+  }
+
+  .tour-help-button {
+    bottom: 16px;
+    right: 16px;
+    width: 40px;
+    height: 40px;
+  }
+}

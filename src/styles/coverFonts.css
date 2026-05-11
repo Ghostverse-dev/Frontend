@@ -1,0 +1,220 @@
+/* ============================
+   COVER TITLE FONTS (@font-face)
+   Self-hosted, all 36 decorative fonts
+   ============================ */
+
+@font-face {
+  font-family: "Fairfax Station NF";
+  src: url("/fonts/FairfaxStationNF-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Clownie Zombies";
+  src: url("/fonts/ClownieZombies-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Chanticleer Roman NF";
+  src: url("/fonts/ChanticleerRomanNF-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sallomae";
+  src: url("/fonts/Sallomae-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Funky Things";
+  src: url("/fonts/FunkyThings-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Storybook Ending";
+  src: url("/fonts/StorybookEnding-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vampirine";
+  src: url("/fonts/Vampirine-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hobby Horse NF";
+  src: url("/fonts/HobbyHorseNF-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Snickle";
+  src: url("/fonts/Snickle-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mo Kidspace";
+  src: url("/fonts/MoKidspace-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kroast Funny";
+  src: url("/fonts/KroastFunny-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Troynex";
+  src: url("/fonts/Troynex-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Zombies Brainless";
+  src: url("/fonts/ZombiesBrainless-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tagurse";
+  src: url("/fonts/Tagurse-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Violance Thriller";
+  src: url("/fonts/ViolanceThriller-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Magical Neverland";
+  src: url("/fonts/MagicalNeverland-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Yourbold";
+  src: url("/fonts/Yourbold-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dream Mount";
+  src: url("/fonts/DreamMount-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Legendary Runes";
+  src: url("/fonts/LegendaryRunes-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Wonder Magic";
+  src: url("/fonts/WonderMagic-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Slytheris Bloodie";
+  src: url("/fonts/SlytherisBloodie-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lilmarie";
+  src: url("/fonts/Lilmarie-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vinomez";
+  src: url("/fonts/Vinomez-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Portus";
+  src: url("/fonts/Portus-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Qilka";
+  src: url("/fonts/Qilka-Bold.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Child Hood";
+  src: url("/fonts/ChildHood-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Beachday";
+  src: url("/fonts/Beachday-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sunday Shine";
+  src: url("/fonts/SundayShine-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Naluka";
+  src: url("/fonts/Naluka-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Katiles Broken";
+  src: url("/fonts/KatilesBroken-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Handcaps";
+  src: url("/fonts/Handcaps-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Saphien";
+  src: url("/fonts/Saphien-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bolnese";
+  src: url("/fonts/Bolnese-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nouveau Nostalgia";
+  src: url("/fonts/NouveauNostalgia-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Wicked Glint";
+  src: url("/fonts/WickedGlint-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kindly Crunch";
+  src: url("/fonts/KindlyCrunch-Regular.ttf") format("truetype");
+  font-display: swap;
+}

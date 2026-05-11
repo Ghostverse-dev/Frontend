@@ -1,0 +1,95 @@
+/* ============================
+   CUSTOM TITLE FONTS (@font-face)
+   Self-hosted, custom decorative fonts
+   ============================ */
+
+@font-face {
+  font-family: "Beauty Magnolia";
+  src: url("../assets/fonts/beauty_magnolia/Beauty Magnolia.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Daily Vibes";
+  src: url("../assets/fonts/daily_vibes/Daily Vibes.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Frosted Breath";
+  src: url("../assets/fonts/frosted_breath/Frosted Breath.ttf")
+    format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Galilea Sans";
+  src: url("../assets/fonts/galilea_sans/GalileaSansBoldItalic_PERSONAL_USE_ONLY.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "La Nuit Des Secrets";
+  src: url("../assets/fonts/la_nuit_des_secrets/La Nuit des Secrets.ttf")
+    format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lovely Rose";
+  src: url("../assets/fonts/lovely_rose/Lovely Rose.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NCL Gasdrifo";
+  src: url("../assets/fonts/ncl_gasdrifo/NCLGasdrifo-Regular.ttf")
+    format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rocky Block";
+  src: url("../assets/fonts/rocky_block/Rocky Block.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Shellan";
+  src: url("../assets/fonts/shellan/Shellan PERSONAL USE ONLY!.ttf")
+    format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Squeaky";
+  src: url("../assets/fonts/squeaky/Squeaky_PERSONAL_USE_ONLY.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sugar Cake";
+  src: url("../assets/fonts/sugar_cake/Sugar Cake.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "The Darling";
+  src: url("../assets/fonts/the_darling/The Darling.otf")
+    format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "The Magic Castle";
+  src: url("../assets/fonts/the_magic_castle/The Magic Castle.ttf")
+    format("truetype");
+  font-display: swap;
+}

@@ -1,0 +1,726 @@
+/* =============================================
+   TemplateSelection — Premium UI Styles
+   ============================================= */
+
+/* Page wrapper with subtle radial gradient */
+.ts-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(147, 51, 234, 0.12) 0%, transparent 60%),
+    #000000;
+  position: relative;
+}
+
+/* Floating ambient orbs */
+.ts-page::before,
+.ts-page::after {
+  content: '';
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(120px);
+  opacity: 0.15;
+  z-index: 0;
+}
+.ts-page::before {
+  width: 500px;
+  height: 500px;
+  background: rgba(147, 51, 234, 0.35);
+  top: -120px;
+  right: -80px;
+  animation: ts-orb-drift 18s ease-in-out infinite alternate;
+}
+.ts-page::after {
+  width: 400px;
+  height: 400px;
+  background: rgba(236, 72, 153, 0.2);
+  bottom: -100px;
+  left: -60px;
+  animation: ts-orb-drift 22s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes ts-orb-drift {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(40px, -30px) scale(1.1); }
+}
+
+/* Section card glassmorphism */
+.ts-card {
+  background: rgba(15, 15, 25, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(147, 51, 234, 0.12);
+  border-radius: 20px;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+.ts-card:hover {
+  border-color: rgba(147, 51, 234, 0.25);
+  box-shadow: 0 0 40px rgba(147, 51, 234, 0.06);
+}
+
+/* Section label (small caps style) */
+.ts-section-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(167, 139, 250, 0.7);
+  margin-bottom: 8px;
+}
+
+/* Section heading */
+.ts-section-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #c084fc, #a855f7, #7c3aed);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (min-width: 768px) {
+  .ts-section-heading {
+    font-size: 1.35rem;
+  }
+}
+
+/* Pill-style selector buttons */
+.ts-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1.5px solid rgba(75, 85, 99, 0.5);
+  background: rgba(31, 31, 46, 0.6);
+  color: rgba(209, 213, 219, 0.85);
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  user-select: none;
+}
+.ts-pill:hover:not(:disabled) {
+  background: rgba(88, 28, 135, 0.25);
+  border-color: rgba(147, 51, 234, 0.5);
+  color: #e9d5ff;
+  transform: translateY(-1px);
+}
+.ts-pill--active {
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.85), rgba(126, 34, 206, 0.95));
+  border-color: rgba(168, 85, 247, 0.7);
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(147, 51, 234, 0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+}
+.ts-pill--active:hover:not(:disabled) {
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.95), rgba(126, 34, 206, 1));
+  transform: translateY(-1px);
+}
+.ts-pill:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Character count square buttons */
+.ts-char-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: 1.5px solid rgba(75, 85, 99, 0.5);
+  background: rgba(31, 31, 46, 0.6);
+  color: rgba(209, 213, 219, 0.85);
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ts-char-btn:hover:not(:disabled) {
+  background: rgba(88, 28, 135, 0.25);
+  border-color: rgba(147, 51, 234, 0.5);
+  color: #e9d5ff;
+  transform: translateY(-1px);
+}
+.ts-char-btn--active {
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.85), rgba(126, 34, 206, 0.95));
+  border-color: rgba(168, 85, 247, 0.7);
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(147, 51, 234, 0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+  transform: scale(1.05);
+}
+.ts-char-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Character card */
+.ts-char-card {
+  background: rgba(15, 15, 30, 0.7);
+  border: 1px solid rgba(75, 85, 99, 0.35);
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+.ts-char-card:hover {
+  border-color: rgba(147, 51, 234, 0.35);
+  box-shadow: 0 4px 24px rgba(147, 51, 234, 0.08);
+}
+
+/* Image upload zone */
+.ts-upload-zone {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  border: 2px dashed rgba(75, 85, 99, 0.5);
+  background: rgba(10, 10, 20, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.ts-upload-zone:hover:not(:disabled) {
+  border-color: rgba(147, 51, 234, 0.6);
+  background: rgba(88, 28, 135, 0.08);
+}
+.ts-upload-zone:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Add character button card */
+.ts-add-char-btn {
+  background: rgba(15, 15, 30, 0.3);
+  border: 2px dashed rgba(75, 85, 99, 0.4);
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  min-height: 160px;
+  transition: all 0.3s ease;
+}
+.ts-add-char-btn:hover:not(:disabled) {
+  border-color: rgba(147, 51, 234, 0.5);
+  background: rgba(88, 28, 135, 0.08);
+}
+
+/* Textarea */
+.ts-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 14px 16px;
+  background: rgba(15, 15, 25, 0.7);
+  border: 1.5px solid rgba(75, 85, 99, 0.4);
+  border-radius: 14px;
+  color: rgba(229, 231, 235, 0.9);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  resize: vertical;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.ts-textarea:focus {
+  outline: none;
+  border-color: rgba(147, 51, 234, 0.6);
+  box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.1);
+}
+.ts-textarea::placeholder {
+  color: rgba(107, 114, 128, 0.6);
+}
+
+/* Input field */
+.ts-input {
+  width: 100%;
+  padding: 9px 14px;
+  background: rgba(15, 15, 25, 0.7);
+  border: 1.5px solid rgba(75, 85, 99, 0.4);
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 0.85rem;
+  text-align: center;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.ts-input:focus {
+  outline: none;
+  border-color: rgba(147, 51, 234, 0.6);
+  box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.1);
+}
+.ts-input::placeholder {
+  color: rgba(107, 114, 128, 0.5);
+}
+
+/* Primary CTA button */
+.ts-btn-primary {
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #9333ea, #7c3aed);
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 4px 24px rgba(147, 51, 234, 0.25);
+}
+.ts-btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, transparent 50%);
+  border-radius: inherit;
+}
+.ts-btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(147, 51, 234, 0.4);
+  background: linear-gradient(135deg, #a855f7, #8b5cf6);
+}
+.ts-btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+.ts-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Loading bar */
+.ts-loading-bar {
+  width: 100%;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(75, 85, 99, 0.3);
+  overflow: hidden;
+}
+.ts-loading-bar-inner {
+  height: 100%;
+  width: 60%;
+  background: linear-gradient(90deg, #9333ea, #ec4899, #9333ea);
+  border-radius: 4px;
+  animation: ts-loading-slide 1.5s ease-in-out infinite;
+}
+@keyframes ts-loading-slide {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+
+/* Error banner */
+.ts-error {
+  padding: 12px 16px;
+  background: rgba(127, 29, 29, 0.25);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: 12px;
+  color: #fca5a5;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+/* Template carousel */
+.ts-carousel-wrapper {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.ts-carousel-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(15, 15, 25, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(147, 51, 234, 0.25);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.25s ease;
+}
+.ts-carousel-nav:hover:not(:disabled) {
+  background: rgba(147, 51, 234, 0.3);
+  border-color: rgba(147, 51, 234, 0.5);
+  transform: translateY(-50%) scale(1.08);
+}
+.ts-carousel-nav:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.ts-carousel-nav--left { left: 8px; }
+.ts-carousel-nav--right { right: 8px; }
+
+@media (min-width: 768px) {
+  .ts-carousel-nav { width: 48px; height: 48px; }
+  .ts-carousel-nav--left { left: 12px; }
+  .ts-carousel-nav--right { right: 12px; }
+}
+
+/* Template card */
+.ts-template-frame {
+  border-width: 3px;
+  border-style: solid;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+.ts-template-frame--active {
+  border-color: rgba(147, 51, 234, 0.8);
+  box-shadow: 0 0 30px rgba(147, 51, 234, 0.15);
+}
+.ts-template-frame--inactive {
+  border-color: rgba(55, 65, 81, 0.5);
+}
+
+/* Dot indicators */
+.ts-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(75, 85, 99, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.ts-dot--active {
+  background: linear-gradient(135deg, #9333ea, #a855f7);
+  width: 28px;
+  border-radius: 5px;
+  box-shadow: 0 0 12px rgba(147, 51, 234, 0.4);
+}
+
+/* Reference character card */
+.ts-ref-card {
+  background: rgba(15, 15, 30, 0.65);
+  border: 1px solid rgba(75, 85, 99, 0.35);
+  border-radius: 14px;
+  padding: 8px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.ts-ref-card:hover {
+  border-color: rgba(147, 51, 234, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(147, 51, 234, 0.1);
+}
+.ts-ref-card--selected {
+  border-color: rgba(34, 197, 94, 0.6);
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.1);
+}
+.ts-ref-card--selected:hover {
+  border-color: rgba(34, 197, 94, 0.7);
+  transform: none;
+}
+
+/* Memory toggle button */
+.ts-memory-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1.5px solid rgba(75, 85, 99, 0.4);
+  background: rgba(31, 31, 46, 0.5);
+  color: #c4b5fd;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.ts-memory-toggle:hover {
+  background: rgba(88, 28, 135, 0.2);
+  border-color: rgba(147, 51, 234, 0.4);
+}
+.ts-memory-toggle--active {
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.8), rgba(126, 34, 206, 0.9));
+  border-color: rgba(168, 85, 247, 0.6);
+  color: #ffffff;
+  box-shadow: 0 4px 16px rgba(147, 51, 234, 0.25);
+}
+
+/* Blend button */
+.ts-blend-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1.5px solid rgba(147, 51, 234, 0.5);
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.75), rgba(126, 34, 206, 0.85));
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.ts-blend-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.9), rgba(126, 34, 206, 1));
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(147, 51, 234, 0.3);
+}
+.ts-blend-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.ts-blend-btn--loading {
+  background: rgba(88, 28, 135, 0.4);
+  cursor: wait;
+}
+
+/* Genre badge */
+.ts-genre-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  background: rgba(147, 51, 234, 0.1);
+  border: 1px solid rgba(147, 51, 234, 0.2);
+  color: #c4b5fd;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Diff highlight view */
+.ts-diff-view {
+  border: 1.5px solid rgba(147, 51, 234, 0.35);
+  border-radius: 14px;
+  padding: 16px;
+  background: rgba(15, 15, 25, 0.7);
+  min-height: 120px;
+  line-height: 1.9;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+}
+
+/* Selected info badge */
+.ts-selected-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  background: rgba(147, 51, 234, 0.12);
+  border: 1px solid rgba(147, 51, 234, 0.25);
+  color: #c4b5fd;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Fade-in animation utility */
+@keyframes ts-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.ts-animate-in {
+  animation: ts-fade-in 0.4s ease-out both;
+}
+
+/* Staggered children animation */
+.ts-stagger > * {
+  animation: ts-fade-in 0.35s ease-out both;
+}
+.ts-stagger > *:nth-child(1) { animation-delay: 0.05s; }
+.ts-stagger > *:nth-child(2) { animation-delay: 0.1s; }
+.ts-stagger > *:nth-child(3) { animation-delay: 0.15s; }
+.ts-stagger > *:nth-child(4) { animation-delay: 0.2s; }
+.ts-stagger > *:nth-child(5) { animation-delay: 0.25s; }
+
+/* Empty state */
+.ts-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  color: rgba(107, 114, 128, 0.7);
+  font-size: 0.85rem;
+  text-align: center;
+  gap: 8px;
+}
+
+/* Remove button (floating) */
+.ts-remove-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(220, 38, 38, 0.8);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+}
+.ts-remove-btn:hover {
+  background: rgba(239, 68, 68, 0.95);
+  transform: scale(1.1);
+}
+
+/* Image remove btn (top-left) */
+.ts-img-remove-btn {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(220, 38, 38, 0.8);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+}
+.ts-img-remove-btn:hover {
+  background: rgba(239, 68, 68, 0.95);
+  transform: scale(1.1);
+}
+
+/* Ref delete btn */
+.ts-ref-delete-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(220, 38, 38, 0.85);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+.ts-ref-delete-btn:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.95);
+  transform: scale(1.1);
+}
+.ts-ref-delete-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Status text helpers */
+.ts-status-success { color: #4ade80; font-size: 0.7rem; text-align: center; }
+.ts-status-info { color: rgba(107, 114, 128, 0.6); font-size: 0.7rem; text-align: center; }
+.ts-status-warning { color: #fbbf24; font-size: 0.7rem; text-align: center; }
+.ts-status-error { color: #f87171; font-size: 0.7rem; text-align: center; }
+
+@media (min-width: 768px) {
+  .ts-status-success,
+  .ts-status-info,
+  .ts-status-warning,
+  .ts-status-error { font-size: 0.75rem; }
+}
+
+/* Hover overlay on ref images */
+.ts-ref-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(147, 51, 234, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+  border-radius: 10px;
+}
+.ts-ref-card:hover .ts-ref-overlay {
+  background: rgba(147, 51, 234, 0.35);
+}
+.ts-ref-overlay span {
+  opacity: 0;
+  transform: translateY(4px);
+  transition: all 0.25s ease;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+.ts-ref-card:hover .ts-ref-overlay span {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Unselect overlay (red-tinted for selected cards) */
+.ts-ref-overlay--unselect {
+  background: rgba(220, 38, 38, 0);
+}
+.ts-ref-card:hover .ts-ref-overlay--unselect {
+  background: rgba(220, 38, 38, 0.35);
+}
+.ts-ref-overlay--unselect span {
+  color: #fecaca;
+}
+
+/* Selected checkmark on ref card */
+.ts-ref-checkmark {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(34, 197, 94, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  z-index: 5;
+}
+
+/* ── Custom scrollbar for Character Library ── */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(147, 51, 234, 0.35) transparent;
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(147, 51, 234, 0.35);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(147, 51, 234, 0.6);
+}
